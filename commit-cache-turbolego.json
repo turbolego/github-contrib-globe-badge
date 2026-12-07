@@ -2759,7 +2759,7 @@
     "ownerAtCommit": "GULBILBOT",
     "commitDate": "2026-11-06T15:08:39.000+01:00",
     "repositoryId": 1027933987,
-    "resolvedAt": 1794023225268,
+    "resolvedAt": 1796620621616,
     "firstSeenAt": 1794023225268
   },
   "eee1181fa408a46092cb64e21195726699c7b649": {
@@ -3219,7 +3219,7 @@
         "turbodevsas/eegbliss": {
           "owner": "TurboDevsAS",
           "fullName": "TurboDevsAS/EEGBliss",
-          "observedAt": "2026-12-06T04:56:21.790Z"
+          "observedAt": "2026-12-07T05:18:14.036Z"
         }
       }
     },
@@ -3229,7 +3229,7 @@
         "turbodevsas/blissbrain_timecrisis_prototype_spillexpo": {
           "owner": "TurboDevsAS",
           "fullName": "TurboDevsAS/BlissBrain_TimeCrisis_Prototype_SpillExpo",
-          "observedAt": "2026-12-06T04:56:22.030Z"
+          "observedAt": "2026-12-07T05:18:14.339Z"
         }
       }
     },
@@ -3239,7 +3239,7 @@
         "dequelabs/axe-core": {
           "owner": "dequelabs",
           "fullName": "dequelabs/axe-core",
-          "observedAt": "2026-12-06T04:56:25.960Z"
+          "observedAt": "2026-12-07T05:18:20.027Z"
         }
       }
     },
@@ -3249,7 +3249,7 @@
         "tvibitnmkt/whaleguruvr": {
           "owner": "tvibitnmkt",
           "fullName": "tvibitnmkt/WhaleGuruVR",
-          "observedAt": "2026-12-06T04:56:20.932Z"
+          "observedAt": "2026-12-07T05:18:13.045Z"
         }
       }
     },
@@ -3259,7 +3259,7 @@
         "badges/awesome-badges": {
           "owner": "badges",
           "fullName": "badges/awesome-badges",
-          "observedAt": "2026-12-06T04:56:25.542Z"
+          "observedAt": "2026-12-07T05:18:18.877Z"
         }
       }
     },
@@ -3269,7 +3269,7 @@
         "ashkulz/committers.top": {
           "owner": "ashkulz",
           "fullName": "ashkulz/committers.top",
-          "observedAt": "2026-12-06T04:56:23.039Z"
+          "observedAt": "2026-12-07T05:18:15.628Z"
         }
       }
     },
@@ -3279,7 +3279,7 @@
         "experis/.github": {
           "owner": "Experis",
           "fullName": "Experis/.github",
-          "observedAt": "2026-12-06T04:56:21.203Z"
+          "observedAt": "2026-12-07T05:18:13.336Z"
         }
       }
     },
@@ -3289,7 +3289,7 @@
         "lhrun/bubble": {
           "owner": "LHRUN",
           "fullName": "LHRUN/bubble",
-          "observedAt": "2026-12-06T04:56:25.734Z"
+          "observedAt": "2026-12-07T05:18:19.743Z"
         }
       }
     },
@@ -3299,7 +3299,7 @@
         "qualweb/qualweb": {
           "owner": "qualweb",
           "fullName": "qualweb/qualweb",
-          "observedAt": "2026-12-06T04:56:23.819Z"
+          "observedAt": "2026-12-07T05:18:16.655Z"
         }
       }
     },
@@ -3309,7 +3309,7 @@
         "progrium/authsite": {
           "owner": "progrium",
           "fullName": "progrium/authsite",
-          "observedAt": "2026-12-06T04:56:21.555Z"
+          "observedAt": "2026-12-07T05:18:13.695Z"
         }
       }
     },
@@ -3319,7 +3319,7 @@
         "andersrodem/konsulent-karma": {
           "owner": "andersrodem",
           "fullName": "andersrodem/konsulent-karma",
-          "observedAt": "2026-12-06T04:56:22.530Z"
+          "observedAt": "2026-12-07T05:18:15.001Z"
         }
       }
     },
@@ -3329,7 +3329,7 @@
         "elektroforeningen/arendalsuka-multicam-stream": {
           "owner": "Elektroforeningen",
           "fullName": "Elektroforeningen/Arendalsuka-Multicam-Stream",
-          "observedAt": "2026-12-06T04:56:22.293Z"
+          "observedAt": "2026-12-07T05:18:14.686Z"
         }
       }
     },
@@ -3339,7 +3339,7 @@
         "turbodevsas/.github": {
           "owner": "TurboDevsAS",
           "fullName": "TurboDevsAS/.github",
-          "observedAt": "2026-12-06T04:56:22.774Z"
+          "observedAt": "2026-12-07T05:18:15.309Z"
         }
       }
     },
@@ -3349,7 +3349,7 @@
         "ggml-org/llama.vscode": {
           "owner": "ggml-org",
           "fullName": "ggml-org/llama.vscode",
-          "observedAt": "2026-12-06T04:56:24.334Z"
+          "observedAt": "2026-12-07T05:18:17.239Z"
         }
       }
     },
@@ -3359,7 +3359,7 @@
         "gulbilbot/gul-bil-bluesky": {
           "owner": "GULBILBOT",
           "fullName": "GULBILBOT/gul-bil-bluesky",
-          "observedAt": "2026-12-06T04:56:23.311Z"
+          "observedAt": "2026-12-07T05:18:16.003Z"
         }
       }
     },
@@ -3378,7 +3378,7 @@
         "cheaper-inference/omniroute": {
           "owner": "cheaper-inference",
           "fullName": "cheaper-inference/OmniRoute",
-          "observedAt": "2026-12-06T04:56:24.785Z"
+          "observedAt": "2026-12-07T05:18:17.960Z"
         }
       }
     },
@@ -3388,7 +3388,7 @@
         "rightnow-ai/openfang": {
           "owner": "RightNow-AI",
           "fullName": "RightNow-AI/openfang",
-          "observedAt": "2026-12-06T04:56:23.573Z"
+          "observedAt": "2026-12-07T05:18:16.321Z"
         }
       }
     },
@@ -3408,7 +3408,7 @@
         "kyzdes/fang-upgrade": {
           "owner": "kyzdes",
           "fullName": "kyzdes/fang-upgrade",
-          "observedAt": "2026-12-06T04:56:24.082Z"
+          "observedAt": "2026-12-07T05:18:16.930Z"
         }
       }
     },
@@ -3418,7 +3418,7 @@
         "criger/agentic-ground-rules": {
           "owner": "criger",
           "fullName": "criger/Agentic-Ground-Rules",
-          "observedAt": "2026-12-06T04:56:25.046Z"
+          "observedAt": "2026-12-07T05:18:18.313Z"
         }
       }
     },
@@ -3428,7 +3428,7 @@
         "turbolego/github-contrib-globe-badge": {
           "owner": "turbolego",
           "fullName": "turbolego/github-contrib-globe-badge",
-          "observedAt": "2026-12-06T04:56:24.786Z"
+          "observedAt": "2026-12-07T05:18:17.961Z"
         }
       }
     },
@@ -3438,7 +3438,7 @@
         "slowduplo/eliaden-hallkart": {
           "owner": "SlowDuplo",
           "fullName": "SlowDuplo/Eliaden-Hallkart",
-          "observedAt": "2026-12-06T04:56:25.281Z"
+          "observedAt": "2026-12-07T05:18:18.622Z"
         }
       }
     }
