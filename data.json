@@ -1,37 +1,9 @@
 {
   "user": "turbolego",
-  "generatedAt": "2026-12-16T10:40:30.764Z",
-  "totalCommits": 190,
-  "totalPullRequests": 31,
+  "generatedAt": "2026-12-17T03:58:15.216Z",
+  "totalCommits": 91,
+  "totalPullRequests": 27,
   "markers": [
-    {
-      "countryCode": "NO",
-      "location": [
-        61.1529386,
-        8.7876653
-      ],
-      "commits": 114,
-      "pullRequests": 4,
-      "owners": [
-        "GULBILBOT",
-        "Experis",
-        "criger"
-      ],
-      "repositories": [
-        {
-          "name": "gul-bil-bluesky",
-          "url": "https://github.com/GULBILBOT/gul-bil-bluesky"
-        },
-        {
-          "name": ".github",
-          "url": "https://github.com/Experis/.github"
-        },
-        {
-          "name": "Agentic-Ground-Rules",
-          "url": "https://github.com/criger/Agentic-Ground-Rules"
-        }
-      ]
-    },
     {
       "countryCode": "BR",
       "location": [
@@ -47,6 +19,29 @@
         {
           "name": "OmniRoute",
           "url": "https://github.com/diegosouzapw/OmniRoute"
+        }
+      ]
+    },
+    {
+      "countryCode": "NO",
+      "location": [
+        61.1529386,
+        8.7876653
+      ],
+      "commits": 15,
+      "pullRequests": 0,
+      "owners": [
+        "Experis",
+        "criger"
+      ],
+      "repositories": [
+        {
+          "name": ".github",
+          "url": "https://github.com/Experis/.github"
+        },
+        {
+          "name": "Agentic-Ground-Rules",
+          "url": "https://github.com/criger/Agentic-Ground-Rules"
         }
       ]
     },
